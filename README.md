@@ -1,4 +1,4 @@
-# Charest Edible Oil Manufacturing Performance Excellence Control Tower
+# Charest Edible Oil Manufacturing Performance & Excellence Control Tower
 ## This FMCG Manufacturing Performance & Excellence Control Tower is an interactive Power BI analytics solution developed to monitor, evaluate and improve manufacturing performance across critical operational functions. The project uses a manufacturing environment involving two packaging lines, 11 packaging machines and three daily production shifts.It integrates production, downtime, quality, inventory, material consumption, manufacturing cost and continuous improvement data into a unified analytical solution.The objective is to demonstrate how data analytics can support operational visibility, performance monitoring and evidence-based decision-making in an FMCG manufacturing environment.
 ![Dashboard](Charest_D.PNG)
 ![Dashboard](Charest_P.PNG)
