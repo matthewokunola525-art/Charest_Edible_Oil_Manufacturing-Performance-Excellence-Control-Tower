@@ -168,4 +168,5 @@ Likewise, ongoing projects should be evaluated in the context of their implement
 - Validate realised savings against reliable financial records.
 - Prioritise improvement initiatives with measurable operational and financial benefits.
 ### PowerBI Link
-[PowerBI interactive Link](
+[PowerBI interactive Link](https://app.powerbi.com/view?r=eyJrIjoiYThiMzE5OTItYTVjZi00YzRiLWE1MTAtMzczYTY4NTQyYzQ5IiwidCI6IjY0M2NkODIwLWU2YzYtNGI2ZC05ZDc5LTJjOTgwOTllMTg3MCJ9)
+
